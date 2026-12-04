@@ -40,7 +40,6 @@
   <depend>rclcpp_components</depend>
   <depend>shape_msgs</depend>
   <depend>std_srvs</depend>
-  <depend>tier4_api_msgs</depend>
   <depend>tier4_control_msgs</depend>
   <depend>tier4_planning_msgs</depend>
   <depend>tier4_system_msgs</depend>
